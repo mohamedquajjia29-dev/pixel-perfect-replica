@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798816065342,
+      "tag": "0000_koora_plus_initial_schema",
+      "breakpoints": true
+    }
+  ]
+}
